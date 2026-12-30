@@ -1,1 +1,2 @@
-aip-site-generator==0.6.0
+# Corresponds to v0.6.8.
+git+https://github.com/aip-dev/site-generator.git@c6ab3bf05c957a20adc90b03e20a84404e9c8410#egg=aip-site-generator
